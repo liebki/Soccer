@@ -5,6 +5,7 @@ import de.liebki.soccer.ball.BallsContainer;
 import de.liebki.soccer.game.GameManager;
 import de.liebki.soccer.skin.SkinChanger;
 import de.liebki.soccer.skin.SkullsContainer;
+import de.liebki.soccer.tools.Metrics;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.NamespacedKey;
@@ -35,22 +36,34 @@ public final class Soccer extends JavaPlugin
 
     public void onEnable() {
         Soccer.instance = this;
+
         Soccer.ballKey = new NamespacedKey((Plugin)Soccer.instance, "BBNB_Ball");
         Soccer.ballRandomKey = new NamespacedKey((Plugin)Soccer.instance, "BBNB_Ball_random");
         Soccer.ballRecipeKey = new NamespacedKey((Plugin)Soccer.instance, "ball_recipe");
         Soccer.teamHatKey = new NamespacedKey((Plugin)Soccer.instance, "team_hat");
+
         this.saveConfigFile("config.yml");
         this.saveConfigFile("messages.yml");
         this.saveConfigFile("skins.yml");
         this.saveConfigFile("games.yml");
+
         loadConfig();
         Messages.load();
+
         Bukkit.getPluginManager().registerEvents((Listener)new EventListener(), (Plugin)this);
         Bukkit.getPluginManager().registerEvents((Listener)new SkinChanger(), (Plugin)this);
+
         this.getCommand("soccer").setExecutor((CommandExecutor)new CommandListener());
         this.getCommand("soccer").setTabCompleter((TabCompleter)new CommandListener());
+
         this.addBallRecipe();
         this.startTicker();
+        this.registerMetrics();
+    }
+
+    private void registerMetrics() {
+        int pluginId = 32400;
+        Metrics metrics = new Metrics(this, pluginId);
     }
     
     public void onDisable() {
