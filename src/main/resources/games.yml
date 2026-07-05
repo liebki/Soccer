@@ -1,0 +1,7 @@
+# ==============================
+# Soccer Game Data
+# ==============================
+# Persistent game definitions and goal cuboids live here.
+# Runtime player/team assignments stay in memory only.
+
+games: {}

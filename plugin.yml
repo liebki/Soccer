@@ -1,0 +1,13 @@
+name: Soccer
+main: de.liebki.soccer.Soccer
+version: 1.0
+api-version: 1.26
+author: liebki
+commands:
+  soccer:
+    usage: /soccer <reload|give|skin|games|game|activate|goal|stats>
+    aliases: [sc]
+permissions:
+  soccer.use:
+    description: Allows access to all Soccer plugin commands.
+    default: op

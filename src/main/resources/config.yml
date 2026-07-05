@@ -1,0 +1,132 @@
+# ==============================
+# Soccer Configuration
+# ==============================
+# Here you can configure the behavior and mechanics of the soccer ball.
+# Colors are supported with '&' (for example, &a, &6, &c).
+
+# ------------------------------
+# Sounds
+# ------------------------------
+BOUNCE_SOUND: "ENTITY_ARMADILLO_STEP"   # Sound played when the ball bounces (any Spigot sound ID)
+
+# ------------------------------
+# Effects
+# ------------------------------
+effects:
+  compatibility_mode: false
+  fallback_particle: "CLOUD"
+  goal:
+    particle: "DUST"
+    sound: "ENTITY_FIREWORK_ROCKET_BLAST"
+    color1:
+      r: 255
+      g: 50
+      b: 50
+    color2:
+      r: 0
+      g: 150
+      b: 255
+  field:
+    particle: "CLOUD"
+    color:
+      r: 255
+      g: 0
+      b: 0
+  ball:
+    punch_particle: "SWEEP_ATTACK"
+    color:
+      r: 255
+      g: 255
+      b: 255
+
+# ------------------------------
+# Default Skin
+# ------------------------------
+# Default skin ID (must exist in skins.yml)
+DEFAULT_SKULLSKIN: "ball"
+
+# ------------------------------
+# Ball Item Settings
+# ------------------------------
+BALL_ITEM:
+  NAME: "&aSoccer Ball"       # Soccer ball item name
+  LORE:                       # Item description (multiple lines allowed)
+    - "&7A soccer ball"
+    - "&7You can kick, throw, and play with it!"
+
+# ------------------------------
+# Crafting Recipe
+# ------------------------------
+BALL_RECIPE:
+  ENABLED: true               # Enable/disable crafting
+  SHAPE:                      # Recipe shape (3 lines, like in a crafting table)
+    - " B "
+    - "BAB"
+    - " B "
+  INGREDIENTS:                # Replace letters from SHAPE with these materials
+    B: "LEATHER"
+    A: "PUFFERFISH"
+
+# ------------------------------
+# Performance & Physics
+# ------------------------------
+IPT: 20                       # Number of physics iterations per tick (20 = default)
+# The higher the value, the slower and more stable the movement.
+
+# ------------------------------
+# Ball Control
+# ------------------------------
+ENABLE_KICK_BY_WALK: true     # Kick the ball by walking
+ENABLE_KICK_BY_SHIFT: true    # Kick the ball while sneaking (Shift)
+ENABLE_HAND_INTERACTION: true # Allow picking up/throwing the ball with hands
+
+# ------------------------------
+# Physical Parameters
+# ------------------------------
+GRAVITY: -0.05                # Gravity (negative value = falling down)
+MAX_SPEED: 40                 # Maximum ball flight speed (BPS)
+MAX_ROT_SPEED: 100            # Maximum rotation speed
+ROT_BREAKING_SPEED: 1000      # How quickly the rotation slows down
+ROT_SPEED_PROPORTION: 1000    # How quickly the ball starts spinning after hits
+
+# ------------------------------
+# Throws & Hit Power
+# ------------------------------
+THROW_CHECKING_SPEED: 0.06    # Throw "charge speed" (higher = faster power increase)
+MAX_THROW_POWER: 17           # Maximum throw power (in BPS)
+MIN_THROW_POWER: 8            # Minimum throw power (in BPS)
+
+# ------------------------------
+# Lifetime & Despawn
+# ------------------------------
+DESPAWN_TIME: 10000           # Time (in ticks) before an inactive ball is dropped (20 = 1 second)
+
+# ------------------------------
+# Bounces & Energy Loss
+# ------------------------------
+DEFAULT_BOUNCE_ENERGY_LOSS: 2 # Default energy loss when hitting a block (Energy / this value)
+# The higher the value, the faster the ball stops.
+
+# ------------------------------
+# Transparent Blocks
+# ------------------------------
+TRANSPARENT_BLOCKS:           # Blocks the ball can pass through
+  - "AIR"
+  - "VOID_AIR"
+  - "CAVE_AIR"
+  - "TALL_GRASS"
+  - "SHORT_GRASS"
+  - "SNOW"
+
+# ------------------------------
+# Per-Block Energy Loss
+# ------------------------------
+BLOCKS_ENERGY_LOSSES:         # Custom coefficients for different blocks
+  WATER: 5
+  SLIME_BLOCK: 1
+  MOSS_BLOCK: 3
+  HAY_BLOCK: 5
+  HONEY_BLOCK: 100
+  ICE: 1.2
+  PACKED_ICE: 1.1
+  BLUE_ICE: 0.9

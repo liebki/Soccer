@@ -1,0 +1,100 @@
+# ==============================
+# Soccer Messages
+# ==============================
+prefix: "&6[Soccer] &r"
+
+# ------------------------------
+# Generic
+# ------------------------------
+no-permission: "&cYou do not have permission to use this command!"
+only-players: "&cThis command can only be used by players!"
+must-hold-ball: "&cYou must hold a soccer ball in your hand!"
+player-not-found: "&cPlayer not found!"
+config-reloaded: "&aConfiguration reloaded!"
+give-success: "&aGave a soccer ball to %player%."
+give-received: "&aYou received a soccer ball from %sender%."
+games-list: "&eGames: &f%games%"
+game-usage: "&cUsage: /soccer game join <game> <1|2> &7| &c/soccer game leave"
+game-joined-team: "&aJoined game &e%game%&a on team &e%team%&a."
+game-left: "&aLeft game &e%game%&a."
+player-joined-game: "&e%player% &7joined game &e%game%&7."
+player-left-game: "&e%player% &7left game &e%game%&7."
+already-in-game: "&cYou are already in a game! Use /soccer game leave first."
+not-in-game: "&cYou are not in any game."
+game-not-found: "&cGame &e%game% &cnot found."
+team-invalid: "&cTeam must be 1 or 2."
+stats-usage: "&cUsage: /soccer stats <game>"
+activate-usage: "&cUsage: /soccer activate <game>"
+credits: "&eSoccer &7is built upon the MIT plugin &bhttps://modrinth.com/plugin/physicalball &7by &eRazerAtheriez&7. Based on the original work by &eEvgenii Egorin (2023)&7, licensed under the MIT License."
+activate-needs-goals: "&cGame &e%game% &cmust have goal 1 and goal 2 first."
+activate-success: "&aSoccer ball activated for game &e%game%&a."
+goal-usage: "&cUsage: /soccer goal <create|remove> <1|2> <game>"
+goal-invalid-index: "&cGoal index must be 1 or 2."
+goal-tool-given: "&aGoal tool given. Left-click=pos1, right-click=pos2 for goal &e%goal% &ain game &e%game%&a."
+goal-pos1-set: "&aGoal position 1 set."
+goal-pos2-set: "&aGoal position 2 set."
+goal-created: "&aGoal &e%goal% &acreated for game &e%game%&a."
+goal-removed: "&aGoal &e%goal% &aremoved from game &e%game%&a."
+goal-scorer: "&aGOAL! You scored in game &e%game%&a!"
+goal-broadcast: "&6GOAL! &e%player% &7scored in game &e%game% &7through goal &e%goal%&7."
+
+# ------------------------------
+# Skins
+# ------------------------------
+skin-reset: "&aSkin reset to default."
+skin-url: "&aSkin set to custom URL."
+skin-player: "&aSkin set to %player%'s skin."
+skin-no-skin: "&cPlayer has no skin!"
+skin-failed: "&cFailed to apply skin!"
+invalid-url: "&cInvalid URL! Please use a valid texture URL from textures.minecraft.net."
+
+# ==============================
+# Throw Controller
+# ==============================
+progress-bar:
+  segments: 8
+  filled: "■"
+  empty: "□"
+  colors:
+    low: "&a"
+    mid: "&6"
+    high: "&c"
+  format: "%color%%bar%"
+
+# ------------------------------
+# Commands Usage
+# ------------------------------
+usage:
+  - "&e/soccer reload &7- Reloads the plugin configuration."
+  - "&e/soccer give [player] &7- Gives a soccer ball to yourself or another player."
+  - "&e/soccer games &7- Lists all games."
+  - "&e/soccer game join <game> <1|2> &7- Join a game on a team."
+  - "&e/soccer game leave &7- Leave your current game."
+  - "&e/soccer stats <game> &7- Show live team stats for a game."
+  - "&e/soccer activate <game> &7- Activates held soccer ball for a game."
+  - "&e/soccer goal create <1|2> <game> &7- Create goal area with iron axe."
+  - "&e/soccer goal remove <1|2> <game> &7- Remove a goal area."
+  - "&e/soccer skin &7- Resets the soccer ball skin to default."
+  - "&e/soccer skin menu &7- Opens the skin selection menu."
+  - "&e/soccer skin <url> [name] &7- Sets a custom skin by URL."
+  - "&e/soccer skin <player> &7- Sets the soccer ball skin to a player's skin."
+  - "&e/soccer credits &7- Show plugin credits."
+
+# ------------------------------
+# Skin Menu
+# ------------------------------
+menu:
+  title: "&7>> Skin Menu <<"
+  page_format: "Page %page%"
+  already_selected: "&7Skin already selected"
+  no_permission: "&c☒ No Access"
+  no_permission_msg: "&7You don't have access to this skin!"
+  can_select: "&7Click to select this skin"
+  select_success: "&aYou selected skin: &e%skin%"
+
+# join/leave broadcasts and helpers
+player-joined-game: "&e%player% &7joined game &e%game%&7."
+player-left-game: "&e%player% &7left game &e%game%&7."
+already-in-game: "&cYou are already in a game! Use /soccer game leave first."
+not-in-game: "&cYou are not in any game."
+

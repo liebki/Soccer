@@ -1,0 +1,98 @@
+menu:
+  items_per_page: 45
+  buttons:
+    previous_page:
+      name: "&ePrevious Page"
+      material: "ARROW"
+      slot: 47
+    next_page:
+      name: "&eNext Page"
+      material: "ARROW"
+      slot: 51
+    close:
+      name: "&x&b&f&f&f&a&aClose"
+      material: "BARRIER"
+      slot: 49
+
+ball:
+  name: "&aSoccer Ball"
+  url: "1e6df1c2bf5b918f6c8879af4c4ecc1dabbe37229284e1f8f6bccdb1ea3d0ac"
+  perm: "soccer.skin.ball"
+  lock_msg: "This skin is not available!"
+
+spiny_ball:
+  name: "&aSpiny Ball"
+  url: "http://textures.minecraft.net/texture/f10d6750c9a08f4b2582b4987deab050ae7d7973875165732afabe4acfb3531e"
+  perm: "soccer.skin.ball"
+  lock_msg: "This skin is not available!"
+
+fireball:
+  name: "&6Fireball"
+  url: "http://textures.minecraft.net/texture/31b75368db9a76332dc6d9e5c00e232fd4238ca1a3019e7b521f14ffc8330e7b"
+  perm: "soccer.skin.ball"
+  lock_msg: "This skin is not available!"
+
+baseball:
+  name: "&fBaseball"
+  url: "http://textures.minecraft.net/texture/86e29a71906112bb2269aa7c00d5ec5b9dd15977cc5ba42c183808eff41dcc96"
+  perm: "soccer.skin.ball"
+  lock_msg: "This skin is not available!"
+
+soccerball_2:
+  name: "&aSoccer Ball 2"
+  url: "http://textures.minecraft.net/texture/4b7479f4d218bb3256e26cd4dfa08cca50af5782cc2bbbdf067c217d8342d3d7"
+  perm: "soccer.skin.ball"
+  lock_msg: "This skin is not available!"
+
+soccerball_3:
+  name: "&aSoccer Ball 3"
+  url: "http://textures.minecraft.net/texture/451f8cfcfb85d77945dc6a3618414093e70436b46d2577b28c727f1329b7265e"
+  perm: "soccer.skin.ball"
+  lock_msg: "This skin is not available!"
+
+slimeball:
+  name: "&aSlime Ball"
+  url: "http://textures.minecraft.net/texture/c160b06d73293cbef849c2edf9a760c6004040e47e074da83d9414277599ba83"
+  perm: "soccer.skin.ball"
+  lock_msg: "This skin is not available!"
+
+purple:
+  name: "&6Beach Ball &7(&dpurple&7)"
+  url: "http://textures.minecraft.net/texture/6db6ec6a21f67aa54dd81709b4b7d5fc97532a53f40d99ffc7f5c16f4747385"
+  perm: "soccer.skin.vip"
+  lock_msg: "Buy VIP to unlock!"
+light_blue:
+  name: "&6Beach Ball &7(&blight blue&7)"
+  url: "http://textures.minecraft.net/texture/9a8feb8979f7e927d69ca83ef783cc9b36d8f10d59c79309aa67b8ef62386d"
+  perm: "soccer.skin.vip"
+  lock_msg: "Buy VIP to unlock!"
+blue:
+  name: "&6Beach Ball &7(&9blue&7)"
+  url: "http://textures.minecraft.net/texture/3d4028c011d63633d2ec04a941672948bf011d1d7a4f145f8ce69c7172d3"
+  perm: "soccer.skin.vip"
+  lock_msg: "Buy VIP to unlock!"
+lime:
+  name: "&6Beach Ball &7(&alime&7)"
+  url: "http://textures.minecraft.net/texture/cc542afeb8c791a4ea35815564290adf53a9641d8328b69fb32e32aed1ae9"
+  perm: "soccer.skin.vip"
+  lock_msg: "Buy VIP to unlock!"
+red:
+  name: "&6Beach Ball &7(&cred&7)"
+  url: "http://textures.minecraft.net/texture/95358341d53685a4e5b15c4d65d5868be5a3d55066faf02ea9d92dde21234"
+  perm: "soccer.skin.vip"
+  lock_msg: "Buy VIP to unlock!"
+orange:
+  name: "&6Beach Ball &7(&6orange&7)"
+  url: "http://textures.minecraft.net/texture/527b22b3b2954c341fd6eb78c8609bc52c1e658117ca5bd9dc845b6c9bd5b44"
+  perm: "soccer.skin.vip"
+  lock_msg: "Buy VIP to unlock!"
+black:
+  name: "&6Beach Ball &7(&8black&7)"
+  url: "http://textures.minecraft.net/texture/61b0165ee2b322968f018034b8d7e2df6135fa94bea7ae81cdf0bcb66ac2"
+  perm: "soccer.skin.vip"
+  lock_msg: "Buy VIP to unlock!"
+yellow:
+  name: "&6Beach Ball &7(&eyellow&7)"
+  url: "http://textures.minecraft.net/texture/cfe8b2e91917426f3ef8d85d3f6c04fffae9ed516a69a348f3f9bcee4a9c91"
+  perm: "soccer.skin.vip"
+  lock_msg: "Buy VIP to unlock!"
